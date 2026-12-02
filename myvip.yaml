@@ -13,7 +13,6 @@ payload:
   - IP-CIDR,1.0.0.1/32
   - IP-CIDR,8.8.4.4/32
   - IP-CIDR,8.8.8.8/32
-  - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,tmdb.org
   - DOMAIN-SUFFIX,ping0.cc
@@ -28,11 +27,9 @@ payload:
   - DOMAIN-SUFFIX,dcard.tw
   - DOMAIN-KEYWORD,javcdn
   - DOMAIN-KEYWORD,cloudflare-dns
-  - DOMAIN,gemini.google.com
   - DOMAIN-SUFFIX,notion.so
   - DOMAIN-SUFFIX,notion.site
   - DOMAIN-SUFFIX,notion.com
-  - PROCESS-NAME,notion
   - PROCESS-NAME,notion.exe
   - DOMAIN-SUFFIX,music.gdstudio.xyz
   - DOMAIN-KEYWORD,dian115
