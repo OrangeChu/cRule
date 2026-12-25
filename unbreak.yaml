@@ -1,9 +1,0 @@
-payload:
-  # ===== 防误杀代理白名单（位于 reject 之前，策略组：🇺🇳 国外网站）=====
-  # 渣打新加坡 (SC Mobile SG) 及其必需的 Adobe / OneTrust 依赖
-  - DOMAIN-SUFFIX,sc.com
-  - DOMAIN-SUFFIX,standardchartered.com
-  - DOMAIN-SUFFIX,standardchartered.com.sg
-  - DOMAIN,xt5cdxyquu.data.adobedc.net
-  - DOMAIN,scb.tt.omtrdc.net
-  - DOMAIN,cdn.cookielaw.org
