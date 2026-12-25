@@ -8,11 +8,6 @@ payload:
   - DOMAIN-SUFFIX,osano.com
   - DOMAIN-SUFFIX,synocommunity.com
   - DOMAIN-SUFFIX,op.gg
-  - DOMAIN-SUFFIX,cloudflare-dns.com
-  - IP-CIDR,1.1.1.1/32
-  - IP-CIDR,1.0.0.1/32
-  - IP-CIDR,8.8.4.4/32
-  - IP-CIDR,8.8.8.8/32
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,tmdb.org
   - DOMAIN-SUFFIX,ping0.cc
@@ -26,7 +21,6 @@ payload:
   - DOMAIN-SUFFIX,rewasd.com
   - DOMAIN-SUFFIX,dcard.tw
   - DOMAIN-KEYWORD,javcdn
-  - DOMAIN-KEYWORD,cloudflare-dns
   - DOMAIN-SUFFIX,notion.so
   - DOMAIN-SUFFIX,notion.site
   - DOMAIN-SUFFIX,notion.com
