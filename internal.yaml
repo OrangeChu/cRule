@@ -1,4 +1,5 @@
 payload:
+  # ===== 内网 / DDNS / NAS / 远控（原有规则）=====
   - DOMAIN-SUFFIX,tpddns.cn
   - DOMAIN-SUFFIX,duckdns.org
   - DOMAIN-SUFFIX,dns-dns.com
@@ -29,7 +30,22 @@ payload:
   - IP-CIDR,34.199.209.0/24,no-resolve
   - IP-CIDR,54.159.2.0/24,no-resolve
   - DOMAIN,v4.plex.tv
-  - IP-CIDR,223.5.5.5/32
-  - IP-CIDR,119.29.29.29/32
   - DOMAIN-SUFFIX,parsec.app
   - DOMAIN-KEYWORD,manxueclaude
+
+  # ===== 微软 / Bing / MSN 直连（从主配置 rules 迁入，位于 reject 之前）=====
+  - DOMAIN,location.microsoft.com
+  - DOMAIN,api.msn.com
+  - DOMAIN,assets.msn.com
+  - DOMAIN-SUFFIX,edgeservices.bing.com
+  - DOMAIN,self.events.data.microsoft.com
+
+  # ===== 国内 DNS 直连（从主配置 rules 迁入，统一补全 no-resolve）=====
+  - IP-CIDR,223.5.5.5/32,no-resolve
+  - IP-CIDR,223.6.6.6/32,no-resolve
+  - IP-CIDR,119.29.29.29/32,no-resolve
+  - IP-CIDR,1.12.12.12/32,no-resolve
+  - IP-CIDR,120.53.53.53/32,no-resolve
+  - DOMAIN,dns.alidns.com
+  - DOMAIN,doh.pub
+  - DOMAIN,dot.pub
