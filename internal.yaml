@@ -58,3 +58,5 @@ payload:
   - DOMAIN,scb.tt.omtrdc.net
   - DOMAIN,cdn.cookielaw.org
   - DOMAIN,dpm.demdex.net
+  - DOMAIN-SUFFIX,onetrust.com
+  - DOMAIN,assets.adobedtm.com
